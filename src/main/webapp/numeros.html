@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Números</title>
+</head>
+<body>
+
+<h3>Operaciones con Números</h3>
+
+<form action="ServletNumeros" method="get">
+
+    <label>Operación:</label>
+    <select name="operacion" required>
+        <option value="mayor">Mayor de 3 números</option>
+        <option value="menor">Menor de 3 números</option>
+        <option value="repetido">Número más repetido</option>
+    </select>
+
+    <br><br>
+
+    Número 1: <input type="number" name="n1" required><br>
+    Número 2: <input type="number" name="n2" required><br>
+    Número 3: <input type="number" name="n3" required><br>
+
+    <br>
+
+    <input type="submit" value="Calcular">
+</form>
+
+</body>
+</html>

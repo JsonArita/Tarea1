@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Binarios</title>
+</head>
+<body>
+
+<h3>Conversión de Binarios</h3>
+
+<form action="ServletBinarios" method="get">
+
+    <label>Operación:</label>
+    <select name="operacion" required>
+        <option value="binToDec">Binario a Decimal</option>
+        <option value="decToBin">Decimal a Binario</option>
+    </select>
+
+    <br><br>
+
+    <label>Número:</label>
+    <input type="text" name="numero" required>
+
+    <br><br>
+
+    <input type="submit" value="Calcular">
+</form>
+
+</body>
+</html>
